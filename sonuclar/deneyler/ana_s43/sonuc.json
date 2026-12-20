@@ -1,0 +1,54 @@
+{
+  "deney": "ana_s43",
+  "grup": "ana",
+  "aciklama": "Ana model (eğitim tohumu 43)",
+  "model": "ytu-ce-cosmos/turkish-gpt2",
+  "parametre": 124439808,
+  "egitim_baglami": 512,
+  "eval_baglami": 512,
+  "warmup": 0.05,
+  "min_lr": 0.1,
+  "clip_norm": 1.0,
+  "egitim_tohumu": 43,
+  "en_iyi_val": 3.176038941832542,
+  "egitim_suresi_dk": 24.953249943256377,
+  "tepe_bellek_gb": 4.996982097625732,
+  "test": {
+    "umar_igan": {
+      "token_kaybi": 2.223227526551706,
+      "token_perplexity": 9.237095778406728,
+      "eos_kaybi": 0.5710902459889651,
+      "bpc": 0.713403877761624,
+      "kelime_perplexity": 32.123438672366774,
+      "puanlanan_token": 494690,
+      "puanlanan_eos": 2500,
+      "karakter": 2221222,
+      "kelime": 316574
+    },
+    "edebiyat": {
+      "token_kaybi": 4.207878482038359,
+      "token_perplexity": 67.21379317439118,
+      "eos_kaybi": 5.771382570266724,
+      "bpc": 1.5018704569726953,
+      "kelime_perplexity": 1966.340844058742,
+      "puanlanan_token": 22749,
+      "puanlanan_eos": 8,
+      "karakter": 91909,
+      "kelime": 12616
+    }
+  },
+  "hikaye": {
+    "eos_orani": 0.9,
+    "ort_yeni_token": 118.85,
+    "ort_kelime": 77.15,
+    "distinct_1": 0.4050550874918989,
+    "distinct_2": 0.824688115561392,
+    "tekrar_orani": 0.0014287166971730715,
+    "ort_uretim_sn": 2.4205999999999994
+  },
+  "oncesi_dizini": "/content/drive/MyDrive/Turkce_GPT2_FineTune/eos_duzeltmesi",
+  "kopya_8gram": {
+    "ortalama": 0.0029179560190918464,
+    "en_yuksek": 0.02040816326530612
+  }
+}

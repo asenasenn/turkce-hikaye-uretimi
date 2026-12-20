@@ -1,0 +1,88 @@
+{
+  "ayarlar": {
+    "onisleme_surumu": 2,
+    "n_train": 20000,
+    "n_val": 2500,
+    "n_test": 2500,
+    "seed": 42,
+    "umar": {
+      "depo": "umarigan/tinystories_tr",
+      "dosya": "data/train-00000-of-00004.parquet",
+      "surum": "bd47d6da00f0900543f94e44cdee3557eb840c9a"
+    },
+    "wiki": {
+      "depo": "wikimedia/wikisource",
+      "dosya": "20231201.tr/train-00000-of-00001.parquet",
+      "surum": "f31a033f5f3d2107b3e864e578710df104a00baa"
+    }
+  },
+  "sentetik": {
+    "incelenen": 25264,
+    "kabul": 25000,
+    "elenen": {
+      "uzunluk": 136,
+      "yarim_kalmis": 128
+    }
+  },
+  "edebiyat": {
+    "bulunan": 80,
+    "elenen": {
+      "cok_kisa": 1
+    },
+    "bulunamayan": [
+      "Doğuran Dağ",
+      "Kuyruksuz Tilki",
+      "Kır Sineği"
+    ]
+  },
+  "ozet": [
+    {
+      "kume": "train",
+      "kaynak": "umar_igan",
+      "belge": 20000,
+      "karakter": 17673942,
+      "kelime": 2517566,
+      "ort_kelime": 125.9
+    },
+    {
+      "kume": "train",
+      "kaynak": "edebiyat",
+      "belge": 64,
+      "karakter": 713926,
+      "kelime": 97090,
+      "ort_kelime": 1517.0
+    },
+    {
+      "kume": "validation",
+      "kaynak": "umar_igan",
+      "belge": 2500,
+      "karakter": 2178361,
+      "kelime": 310295,
+      "ort_kelime": 124.1
+    },
+    {
+      "kume": "validation",
+      "kaynak": "edebiyat",
+      "belge": 8,
+      "karakter": 76034,
+      "kelime": 10502,
+      "ort_kelime": 1312.8
+    },
+    {
+      "kume": "test",
+      "kaynak": "umar_igan",
+      "belge": 2500,
+      "karakter": 2221222,
+      "kelime": 316574,
+      "ort_kelime": 126.6
+    },
+    {
+      "kume": "test",
+      "kaynak": "edebiyat",
+      "belge": 8,
+      "karakter": 91909,
+      "kelime": 12616,
+      "ort_kelime": 1577.0
+    }
+  ]
+}

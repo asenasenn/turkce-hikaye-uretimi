@@ -1,0 +1,11 @@
+# Notebook'lar Google Colab'da (Python 3.13, PyTorch 2.14.1 + CUDA 13.0, Transformers 5.24.1) çalıştırılmıştır.
+torch>=2.4
+transformers>=4.44
+huggingface_hub>=0.23
+pyarrow>=15
+numpy
+pandas
+matplotlib
+scipy
+scikit-learn
+gradio>=4.0

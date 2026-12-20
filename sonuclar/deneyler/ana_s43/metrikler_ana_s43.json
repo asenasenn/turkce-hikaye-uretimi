@@ -1,0 +1,24 @@
+{
+  "umar_igan": {
+    "token_kaybi": 2.223227526551706,
+    "token_perplexity": 9.237095778406728,
+    "eos_kaybi": 0.5710902459889651,
+    "bpc": 0.713403877761624,
+    "kelime_perplexity": 32.123438672366774,
+    "puanlanan_token": 494690,
+    "puanlanan_eos": 2500,
+    "karakter": 2221222,
+    "kelime": 316574
+  },
+  "edebiyat": {
+    "token_kaybi": 4.207878482038359,
+    "token_perplexity": 67.21379317439118,
+    "eos_kaybi": 5.771382570266724,
+    "bpc": 1.5018704569726953,
+    "kelime_perplexity": 1966.340844058742,
+    "puanlanan_token": 22749,
+    "puanlanan_eos": 8,
+    "karakter": 91909,
+    "kelime": 12616
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "python": "3.13.18",
+  "torch": "2.14.1+cu130",
+  "transformers": "5.24.1",
+  "gpu": "Tesla T4",
+  "token_sayilari": {
+    "validation/umar_igan": {
+      "belge": 2500,
+      "token": 487138
+    },
+    "test/umar_igan": {
+      "belge": 2500,
+      "token": 497190
+    },
+    "train/umar_igan": {
+      "belge": 20000,
+      "token": 3954523
+    },
+    "train/edebiyat": {
+      "belge": 64,
+      "token": 170182
+    },
+    "validation/edebiyat": {
+      "belge": 8,
+      "token": 18210
+    },
+    "test/edebiyat": {
+      "belge": 8,
+      "token": 22757
+    }
+  }
+}

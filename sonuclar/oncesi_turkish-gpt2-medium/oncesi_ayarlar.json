@@ -1,0 +1,31 @@
+{
+  "olcum_surumu": "eser_bazli",
+  "model": "ytu-ce-cosmos/turkish-gpt2-medium",
+  "corpus": "622b8237c7a6ebf836160044c524f8096e2bb9d58e2f1d9a76b8c1be6e7c8661",
+  "block": 512,
+  "hassasiyet": "torch.float16",
+  "gen": {
+    "max_new_tokens": 250,
+    "do_sample": true,
+    "temperature": 0.8,
+    "top_k": 50,
+    "top_p": 0.95,
+    "repetition_penalty": 1.1
+  },
+  "seeds": [
+    17,
+    29
+  ],
+  "prompts": [
+    "Bir varmış bir yokmuş, evvel zaman içinde…",
+    "Evvel zaman içinde, kalbur saman içinde, bir padişahın üç kızı varmış.",
+    "Keloğlan bir gün anasına, “Ana, ben gurbete gideceğim,” demiş.",
+    "Yağmur başlamadan önce Elif, okulun arkasındaki bahçede küçük bir kutu buldu.",
+    "Köyün en yaşlı ağacı o sabah ilk kez konuştu.",
+    "“Bunu yalnız ikimiz bileceğiz,” dedi Deniz. Tam o anda kapı çaldı.",
+    "Küçük kedi Pamuk, bir sabah pencereden baktığında bahçenin karla kaplandığını gördü.",
+    "Ali, dedesinin tavan arasında unuttuğu eski bir haritayı buldu.",
+    "Deniz kenarındaki küçük kasabada herkes yaşlı balıkçı Hasan Dayı’yı tanırdı.",
+    "Ece, anneannesinin verdiği bakır anahtarı mavi cebine koydu. Anahtarın yalnızca değirmenin arka kapısını açtığını biliyordu. Sabah tek başına yola çıktı. Köyün sokakları yağmurdan sonra sessizdi. Yokuşun başında ekmek taşıyan komşusuna yardım etti. Komşusu ona dere kenarındaki yolun sular altında kaldığını söyledi. Ece tepeye çıkan taş patikayı seçti. Yol boyunca iki serçenin bir çitin üzerinde ötüşünü duydu. Bir süre sonra değirmenin çatısı göründü. Ön kapının önünde ıslak bir köpek yatıyordu. Ece su birikintisini atlayıp etrafa baktı. Değirmen çarkı durmuştu. Rüzgâr duvarın dibindeki kuru yaprakları savrulmuş dalların arasına itiyordu. Bulutlar artınca hava yeniden karardı. Ece değirmenin çevresinde dolaşıp arka kapıya ulaştı."
+  ]
+}

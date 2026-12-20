@@ -1,0 +1,252 @@
+{
+  "1": {
+    "model": "oncesi",
+    "tohum": 17,
+    "girdi": 6
+  },
+  "2": {
+    "model": "block128",
+    "tohum": 17,
+    "girdi": 6
+  },
+  "3": {
+    "model": "block128",
+    "tohum": 17,
+    "girdi": 1
+  },
+  "4": {
+    "model": "medium",
+    "tohum": 17,
+    "girdi": 10
+  },
+  "5": {
+    "model": "ekd_yok",
+    "tohum": 17,
+    "girdi": 10
+  },
+  "6": {
+    "model": "block128",
+    "tohum": 17,
+    "girdi": 8
+  },
+  "7": {
+    "model": "medium",
+    "tohum": 17,
+    "girdi": 8
+  },
+  "8": {
+    "model": "medium",
+    "tohum": 17,
+    "girdi": 6
+  },
+  "9": {
+    "model": "medium",
+    "tohum": 17,
+    "girdi": 7
+  },
+  "10": {
+    "model": "ana",
+    "tohum": 17,
+    "girdi": 8
+  },
+  "11": {
+    "model": "ekd_yok",
+    "tohum": 17,
+    "girdi": 8
+  },
+  "12": {
+    "model": "ekd_yok",
+    "tohum": 17,
+    "girdi": 2
+  },
+  "13": {
+    "model": "medium",
+    "tohum": 17,
+    "girdi": 1
+  },
+  "14": {
+    "model": "block128",
+    "tohum": 17,
+    "girdi": 4
+  },
+  "15": {
+    "model": "ana",
+    "tohum": 17,
+    "girdi": 9
+  },
+  "16": {
+    "model": "oncesi",
+    "tohum": 17,
+    "girdi": 8
+  },
+  "17": {
+    "model": "oncesi",
+    "tohum": 17,
+    "girdi": 5
+  },
+  "18": {
+    "model": "ekd_yok",
+    "tohum": 17,
+    "girdi": 9
+  },
+  "19": {
+    "model": "block128",
+    "tohum": 17,
+    "girdi": 10
+  },
+  "20": {
+    "model": "block128",
+    "tohum": 17,
+    "girdi": 5
+  },
+  "21": {
+    "model": "ekd_yok",
+    "tohum": 17,
+    "girdi": 5
+  },
+  "22": {
+    "model": "oncesi",
+    "tohum": 17,
+    "girdi": 10
+  },
+  "23": {
+    "model": "block128",
+    "tohum": 17,
+    "girdi": 9
+  },
+  "24": {
+    "model": "block128",
+    "tohum": 17,
+    "girdi": 2
+  },
+  "25": {
+    "model": "block128",
+    "tohum": 17,
+    "girdi": 7
+  },
+  "26": {
+    "model": "medium",
+    "tohum": 17,
+    "girdi": 2
+  },
+  "27": {
+    "model": "ana",
+    "tohum": 17,
+    "girdi": 7
+  },
+  "28": {
+    "model": "medium",
+    "tohum": 17,
+    "girdi": 3
+  },
+  "29": {
+    "model": "ekd_yok",
+    "tohum": 17,
+    "girdi": 3
+  },
+  "30": {
+    "model": "ana",
+    "tohum": 17,
+    "girdi": 6
+  },
+  "31": {
+    "model": "oncesi",
+    "tohum": 17,
+    "girdi": 4
+  },
+  "32": {
+    "model": "medium",
+    "tohum": 17,
+    "girdi": 5
+  },
+  "33": {
+    "model": "ekd_yok",
+    "tohum": 17,
+    "girdi": 1
+  },
+  "34": {
+    "model": "ana",
+    "tohum": 17,
+    "girdi": 1
+  },
+  "35": {
+    "model": "medium",
+    "tohum": 17,
+    "girdi": 4
+  },
+  "36": {
+    "model": "oncesi",
+    "tohum": 17,
+    "girdi": 7
+  },
+  "37": {
+    "model": "ana",
+    "tohum": 17,
+    "girdi": 2
+  },
+  "38": {
+    "model": "block128",
+    "tohum": 17,
+    "girdi": 3
+  },
+  "39": {
+    "model": "ana",
+    "tohum": 17,
+    "girdi": 10
+  },
+  "40": {
+    "model": "ekd_yok",
+    "tohum": 17,
+    "girdi": 6
+  },
+  "41": {
+    "model": "oncesi",
+    "tohum": 17,
+    "girdi": 1
+  },
+  "42": {
+    "model": "ana",
+    "tohum": 17,
+    "girdi": 3
+  },
+  "43": {
+    "model": "ana",
+    "tohum": 17,
+    "girdi": 5
+  },
+  "44": {
+    "model": "medium",
+    "tohum": 17,
+    "girdi": 9
+  },
+  "45": {
+    "model": "oncesi",
+    "tohum": 17,
+    "girdi": 3
+  },
+  "46": {
+    "model": "ekd_yok",
+    "tohum": 17,
+    "girdi": 7
+  },
+  "47": {
+    "model": "ekd_yok",
+    "tohum": 17,
+    "girdi": 4
+  },
+  "48": {
+    "model": "oncesi",
+    "tohum": 17,
+    "girdi": 2
+  },
+  "49": {
+    "model": "ana",
+    "tohum": 17,
+    "girdi": 4
+  },
+  "50": {
+    "model": "oncesi",
+    "tohum": 17,
+    "girdi": 9
+  }
+}

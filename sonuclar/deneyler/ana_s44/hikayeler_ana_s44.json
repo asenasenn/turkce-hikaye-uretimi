@@ -1,0 +1,202 @@
+[
+  {
+    "model": "ana_s44",
+    "girdi": 1,
+    "tohum": 17,
+    "baslangic": "Bir varmış bir yokmuş, evvel zaman içinde…",
+    "devam": "Bir gün Lily adında küçük bir kız, annesiyle birlikte parka gitti. Salıncakta oynadılar ama çok eğlenmediler.\n\nOyuncaklarını yere atıp annelerinin yanına koştular. Anneleri \"Lily, bu salıncağa gidip onu daha yükseğe kaldıralım\" dedi.\n\nLily, annesinin dediğini yaptı ve salıncağın tepesine tırmanmaya başladı. Aniden yüksek bir ses duydu. Etrafına baktı ve bir çocuğun oynadığını gördü!\n\n\"Merhaba çocuklar!\" dedi Lily, çocuğa doğru koşarak.\n\n\"Hadi Lily, bu salıncağa gidip onu daha yükseğe kaldıralım!\" dedi çocuk.\n\nLily başını salladı ve bir tane daha alıp kaydıraktan aşağı kaydı. Çocuğun salıncağa oturmasını izledi. Çok güzeldi.\n\nAma sonra başka bir şey gördü; salıncakta bir adam vardı! Lily'nin annesi ona ne olduğunu sordu ve Lily ona ne yaptığını sordu.\n\nAdam gülümsedi ve şöyle dedi: \"Hey, sen iyi bir oyuncussun. Ama aynı zamanda oyuncaklarını da kaybetmek istemezsin.\"\n\nLily başını salladı ve şöyle dedi: \"Teşekkür ederim anne. Beni rahat bıraktığın için teşekkür ederim. Sen benim en iyisisin.\"",
+    "eos_ile_bitti": false,
+    "yeni_token": 250,
+    "sure_sn": 6.092
+  },
+  {
+    "model": "ana_s44",
+    "girdi": 1,
+    "tohum": 29,
+    "baslangic": "Bir varmış bir yokmuş, evvel zaman içinde…",
+    "devam": "Bir gün bahçede küçük bir kuşla karşılaştı. Kuş kanatlarını çırpıp onun uçmasına yardım ediyordu. Kuşu yavaşça kanatlarının üzerinden çekerek ona doğru koştu.\n\nKuş \"Merhaba kuş, bu benim uçağımla uçabiliyorum\" dedi.\n\nKuş \"İyi misin kuş?\" diye sordu. Kuş cevapladı: \"Evet, çok mutluyum!\"\n\nKuşu yavaşça uçup takip ettiler ve küçük kuş \"Evet, uçabiliyorum!\" dedi.\n\nKuş gülümsedi ve \"Uçma maceralarımı seviyorum! Uçmak eğlenceli! Uçmak için sabırsızlanıyorum\" dedi.",
+    "eos_ile_bitti": true,
+    "yeni_token": 119,
+    "sure_sn": 2.603
+  },
+  {
+    "model": "ana_s44",
+    "girdi": 2,
+    "tohum": 17,
+    "baslangic": "Evvel zaman içinde, kalbur saman içinde, bir padişahın üç kızı varmış.",
+    "devam": "Padişah kızlarının en güzeliydi. Bir gün padişah kızına, \"Baba, beni eve gönder, sarayına buyurun!\" demiş. Kızının annesi, \"Hayır efendim, padişahımızın evinde kalmayacağız. Gelip bizimle oynamak ister misin?\" diye sordu.\n\nKızın babası, \"Evet lütfen! Gelip, bizimle oynayabilirsin. Ama bana teslim olacaksan, benim de onu teslim etmemi beklemelisin\" dedi. Padişah kızını alıp saraya götürdü. Kızı çok mutluydu ve artık padişahın evine gitme zamanı gelmişti.\n\nOğlan eve döndüğünde, padişah kızını her gördüğünde mutlu oluyormuş. O kadar mutluydu ki, \"Vay be! Çok tatlı bir kızsın!\" diyordu.",
+    "eos_ile_bitti": true,
+    "yeni_token": 141,
+    "sure_sn": 2.683
+  },
+  {
+    "model": "ana_s44",
+    "girdi": 2,
+    "tohum": 29,
+    "baslangic": "Evvel zaman içinde, kalbur saman içinde, bir padişahın üç kızı varmış.",
+    "devam": "Kızları çok efendiye benziyordu.\n\nBir gün padişah kızını ziyarete geldi. Padişah ona \"Merhaba çocuklar! Size bir şey anlatacağım. Ne tür hediyeler götüreceksiniz?\" diye sordu. Kız cevap verdi: \"Kızı büyük bir tepsi süt getirecek. Bu nefis olacak. Bir kutu süt alabilir miyim lütfen?\"\n\nKız cevap verdi: \"Tabii ki yapabilirsin. Ama önce mutfağa gidip biraz su içmemiz lazım. Çok fazla yemek pişirmek istemiyoruz.\"\n\nBöylece saraydaki herkes suyu içti ve çok lezzetliydi. Padişah gülümsedi, kızının da hoşuna gittiğini görünce mutlu oldu. Herkes tatlılarını yudumladı ve prensesle tanıştılar. Prenses çok iyi arkadaştı. İkisi de birlikte büyük bir pasta yemeyi sevdiler.",
+    "eos_ile_bitti": true,
+    "yeni_token": 143,
+    "sure_sn": 2.063
+  },
+  {
+    "model": "ana_s44",
+    "girdi": 3,
+    "tohum": 17,
+    "baslangic": "Keloğlan bir gün anasına, “Ana, ben gurbete gideceğim,” demiş.",
+    "devam": "Anası bunun doğru olmadığını anladı ve onu köyüne götürdü.\n\nNazik yaşlı adam ve köylüler, onu gördüklerinde çok şaşırdılar. “Vay be!” dediler. Annem şöyle dedi: \"Bu çok cesur bir adım.\" \"Teşekkürler büyükanne!\"\n\nLily başını salladı ve kabul etti. Gülümsedi ve vedalaştı.\n\nAnnem ve babam da vedalaşıp köye gittiler. Lily büyükanne gibi cesur olduğu için kendisiyle gurur duyuyordu.",
+    "eos_ile_bitti": true,
+    "yeni_token": 93,
+    "sure_sn": 1.555
+  },
+  {
+    "model": "ana_s44",
+    "girdi": 3,
+    "tohum": 29,
+    "baslangic": "Keloğlan bir gün anasına, “Ana, ben gurbete gideceğim,” demiş.",
+    "devam": "Annesi de yanına gelmiş ve ona bunu söylemiş.\n\nBöylece oğlana iki mektupla geri döndüler. Mektupları ormandaki diğer çocuklara gösterdiler. Ormandaki herkes onun mektubunu beğendi. Ormandaki diğer çocuklar da ona el salladı. Hepsi el salladı.\n\nGünün sonunda oğlana veda edip vedalaştılar. O günden sonra baba oğul vedalaşıp el salladılar.",
+    "eos_ile_bitti": true,
+    "yeni_token": 71,
+    "sure_sn": 1.171
+  },
+  {
+    "model": "ana_s44",
+    "girdi": 4,
+    "tohum": 17,
+    "baslangic": "Yağmur başlamadan önce Elif, okulun arkasındaki bahçede küçük bir kutu buldu.",
+    "devam": "Üzerinde büyük sarı bir kalem vardı ve onu açtı. Kalem, \"Bu bir mektup ve öğretmenimden onu saklamasını istedim\" dedi.\n\nÖğretmen gülümsedi ve şöyle dedi: \"Merak etme, sana geri döneceğim.\" O andan itibaren, mektup ve öğretmenle birlikte okulda kaldı.",
+    "eos_ile_bitti": true,
+    "yeni_token": 57,
+    "sure_sn": 1.415
+  },
+  {
+    "model": "ana_s44",
+    "girdi": 4,
+    "tohum": 29,
+    "baslangic": "Yağmur başlamadan önce Elif, okulun arkasındaki bahçede küçük bir kutu buldu.",
+    "devam": "Kutunun içinde ne olduğunu görmek istedi. Annesine bunun nasıl yapılacağını göstermek için koştu ve ona bunu gösterdi.\n\n\"Anne, bu kutuyu alabilir miyim?\" diye sordu. \"Belki de bu çok güzel olurdu.\"\n\nAnnem başını salladı ve şöyle dedi: \"Evet ama dikkatli olmalısın. Bir tane bulmana yardım edeceğim!\"\n\nAma sonra annesi ondan yine de biraz kağıt parçası ödünç almasına izin vermesini istedi. \"Tamam anne!\" dedi.\n\nBöylece annem bunu biraz kağıda yapıştırdı ve bunu daha sonra bir araya getirecek olan bir klasöre koydu. Kutuya baktı ve birkaç tane çıkardı. Bunları da kutunun içine koydu ve şöyle dedi: \"İşte bu kadar! Bunu alabilirsin!\"\n\nAnnem gülümsedi ve şöyle dedi: \"Evet yapabilirsin. Ama önce bu kutuyu bana geri vermen gerekiyor. Belki sana faydası olur.\"\n\nBu yüzden annesinin sözünü dinledi ve onu aldı. Kutuyu alıp annesine götürdü. Bu onu memnun etti. Ayrıca annesinin onu affettiğini ve ona nazik davrandığını da biliyordu.",
+    "eos_ile_bitti": true,
+    "yeni_token": 205,
+    "sure_sn": 3.749
+  },
+  {
+    "model": "ana_s44",
+    "girdi": 5,
+    "tohum": 17,
+    "baslangic": "Köyün en yaşlı ağacı o sabah ilk kez konuştu.",
+    "devam": "Yaşlı ağaç gülümsedi ve şöyle dedi: \"Merhaba! Burada ne yapıyorsun?\"\n\nLily, \"Bu bir ağaç! Ağacı korumak için buradayım. Her gün sana zarar vermemeye çalışıyorum\" diye yanıtladı.\n\nAğaç başını salladı ve \"Teşekkür ederim Lily! Bana yardım ettiğin için teşekkür ederim\" dedi. O günden sonra Lily ağacı her zaman korudu ve her zaman güvende tuttu.",
+    "eos_ile_bitti": true,
+    "yeni_token": 81,
+    "sure_sn": 1.538
+  },
+  {
+    "model": "ana_s44",
+    "girdi": 5,
+    "tohum": 29,
+    "baslangic": "Köyün en yaşlı ağacı o sabah ilk kez konuştu.",
+    "devam": "\"Seninle birlikte büyüyebilir miyim?\" diye sordu.\n\nKoyunları dikkatle izledi. Aniden bir ses duydu. O bir köpekti! O da korkmuştu.\n\nYaşlı ağaç şöyle dedi: \"Hayır, senin için büyük ağaç inşa etmek istemiyorum. Lütfen bana yardım et.\"\n\nYaşlı ağaç cevap verdi: \"Ama ne yapabiliriz? Ağaçtan büyük bir gövde yapmak istiyorum. Ama bu bir dal.\"\n\nYaşlı ağaç, \"Bunun üzerine nasıl dal öreceğiz?\" diye sordu.\n\nAğaç, \"Bir ipimiz var. Örmek için ihtiyacımız olan tüm yumuşak ve esnek malzemeler burada\" dedi.\n\nKoyu yeşil dalları kestiler ve bir dalın etrafına sardılar. Ağacın gövdesine sımsıkı sarıldılar. Daha sonra ağacın üzerine bir battaniye koydular. Örümceği ağaca bağladılar.\n\nYavruları ve kuzenleri bahçede birlikte oynuyorlardı. Ağaç çok güzel görünüyordu. Ve onlar mutluydu.",
+    "eos_ile_bitti": true,
+    "yeni_token": 191,
+    "sure_sn": 3.453
+  },
+  {
+    "model": "ana_s44",
+    "girdi": 6,
+    "tohum": 17,
+    "baslangic": "“Bunu yalnız ikimiz bileceğiz,” dedi Deniz. Tam o anda kapı çaldı.",
+    "devam": "Annem şöyle açıkladı: \"Hayır anne, kapıyı açamayız. Biz sadece eve gitme vakti gelene kadar onunla ilgileniriz.”\n\nDeniz kapıyı açtı ve yatma zamanının geldiğini biliyordu. Annesine sarıldı ve ona sarıldı. O andan itibaren Deniz'in annesi her zaman bir araya geldi ve birlikte çok eğlendiler.",
+    "eos_ile_bitti": true,
+    "yeni_token": 63,
+    "sure_sn": 1.229
+  },
+  {
+    "model": "ana_s44",
+    "girdi": 6,
+    "tohum": 29,
+    "baslangic": "“Bunu yalnız ikimiz bileceğiz,” dedi Deniz. Tam o anda kapı çaldı.",
+    "devam": "Annem içeri girdi ve şöyle dedi: \"İşte, ben de size bir hediyem var. Bana yardım etmek ister misiniz?\"\n\nDeniz başını salladı ve şöyle dedi: \"Evet lütfen! Her birine birer çiçek vereceğim.\"\n\nAnnem gülümsedi ve \"Teşekkür ederim anne. Çok naziksin\" dedi.\n\nBir sonraki ziyaret için sabırsızlanıyorum!\"",
+    "eos_ile_bitti": true,
+    "yeni_token": 74,
+    "sure_sn": 2.375
+  },
+  {
+    "model": "ana_s44",
+    "girdi": 7,
+    "tohum": 17,
+    "baslangic": "Küçük kedi Pamuk, bir sabah pencereden baktığında bahçenin karla kaplandığını gördü.",
+    "devam": "Aniden aklına bir fikir geldi ve pencereyi kapatıp içine bakmaya karar verdi.\n\nToz beyaza boyalı küçük bir ev gördü. Oraya doğru koştu ve kapıyı açtı. Pencereyi açtı ve içeride parlak bir şeyler gördü.\n\n\"Anne, büyükanne!\" dedi küçük kedi. \"Hadi onu açalım.\"\n\nAnnem içeri girdi ve büyükanneye kocaman sarıldı. Küçük kediyi eve götüreceğini söyledi. Küçük kedi o kadar mutluydu ki, \"Teşekkür ederim anne!\" dedi.",
+    "eos_ile_bitti": true,
+    "yeni_token": 99,
+    "sure_sn": 3.052
+  },
+  {
+    "model": "ana_s44",
+    "girdi": 7,
+    "tohum": 29,
+    "baslangic": "Küçük kedi Pamuk, bir sabah pencereden baktığında bahçenin karla kaplandığını gördü.",
+    "devam": "Ama sonra yağmur durdu ve küçük kedi eve döndü.\n\nKüçük kedi pencereye baktı ve içeri girme zamanının geldiğini anladı. Dışarıda yağmur damlalarının yağdığını görünce şaşırdı!\n\nKüçük kedi, \"Hadi içeri girelim!\" dedi. Ancak bahçede yağmur olduğunda içeri girmek istemedi. Bir süre dışarıda kaldı ve sonunda dışarı çıktı. Çok mutluydu ve çok mutlu oldu.",
+    "eos_ile_bitti": true,
+    "yeni_token": 72,
+    "sure_sn": 1.359
+  },
+  {
+    "model": "ana_s44",
+    "girdi": 8,
+    "tohum": 17,
+    "baslangic": "Ali, dedesinin tavan arasında unuttuğu eski bir haritayı buldu.",
+    "devam": "Onu alıp cebine koydu. O kadar heyecanlıydı ki!\n\nO andan itibaren dede ve dede, haritanın orijinalini bulmak için her zaman yeni haritalar bulmaya çalışıyorlardı.",
+    "eos_ile_bitti": true,
+    "yeni_token": 34,
+    "sure_sn": 0.663
+  },
+  {
+    "model": "ana_s44",
+    "girdi": 8,
+    "tohum": 29,
+    "baslangic": "Ali, dedesinin tavan arasında unuttuğu eski bir haritayı buldu.",
+    "devam": "Bulduğu harita çok güzeldi. O kadar heyecanlıydı ki...\n\nDede, \"Bu haritada ne var?\" dedi.\n\nPaleontologlar haritaya baktılar ve şöyle dediler: \"Bunlar büyük, büyük, korkunç, korkunç ama bunların hepsi bizim için değil!\"\n\nTommy o kadar mutluydu ki! Haritanın içinde ne olduğunu merak etti. Böylece haritayla oynamaya devam etti.\n\n\"Bak Tommy, bu muhteşem bir harita!\" dedi annesi.\n\nTommy gülümsedi. \"Çok güzel, bu yüzden onu dikkatlice açıp açamayacağımı görmek istedim.\"\n\nAnnesi haritayı açtı ve \"Bu çok havalı, hadi eve gidelim\" dedi.\n\nBöylece Tommy ve annesi eve gittiler ve birlikte çalıştılar. Haritayı eve götürüp annelerinin yardımıyla yeniden dekore ettiler.",
+    "eos_ile_bitti": true,
+    "yeni_token": 163,
+    "sure_sn": 3.061
+  },
+  {
+    "model": "ana_s44",
+    "girdi": 9,
+    "tohum": 17,
+    "baslangic": "Deniz kenarındaki küçük kasabada herkes yaşlı balıkçı Hasan Dayı’yı tanırdı.",
+    "devam": "Bir gün Hasan Dayı, \"Balık tutmayı seviyorum, bu yüzden onları eve götürmeye karar verdim\" dedi.\n\nAniden bir ses duydu ve şöyle dedi: \"Evet, yakında geri döneceğiz. Haydi, haydi eve gidelim.\"\n\nYaşlı balıkçı gülümsedi ve şöyle dedi: \"Çok eğlenceli! Umarım yakında geri döneriz!\"\n\nKibar balık daha sonra evine geri döndü ve çok geçmeden büyük balık da geri döndü! Yaşlı balık, \"Bu kadar nazik olduğun için teşekkür ederim. Seni tekrar görmeyi sabırsızlıkla bekleyerek ayrıldık\" diye yazdı.",
+    "eos_ile_bitti": true,
+    "yeni_token": 113,
+    "sure_sn": 2.11
+  },
+  {
+    "model": "ana_s44",
+    "girdi": 9,
+    "tohum": 29,
+    "baslangic": "Deniz kenarındaki küçük kasabada herkes yaşlı balıkçı Hasan Dayı’yı tanırdı.",
+    "devam": "Bir gün sahilde yüzerken kötü bir balık gördü. Balıkları temizleyip yememeye karar verdi. Hasan dayı balığı görünce çok üzüldü ve şöyle dedi: “Ağzım için ağzıma su sıçratmayacağım.”\n\nBunun üzerine Hasan Dayı, \"Bana dikkat et çünkü çok kirliler\" dedi.\n\nBüyükbabası şöyle dedi: \"Bu kötü balıkların ağzınıza su sıçratmasına izin vermeyin.\"\n\nKızı onu dinlemedi ve ona bir sopa uzattı. \"Lütfen bana bunu söyleme. Benim ağzım temiz.\"\n\nKüçük kız o kadar korktu ki \"Hayır! Ağzımı kirleteceğim!\" dedi.\n\nAma sonra küçük kız büyükbabasını dinlemiş olmayı diledi. Büyükbabasına sarıldı ve şöyle dedi: \"Sorun değil! Sadece biraz sabır ve anlayış göstermelisin. Belki sana faydası dokunacak başka bir şey bulabiliriz.\"\n\nKüçük kız gülümsedi ve şöyle dedi: \"Tamam! Ama dikkatli ol ve kurallara uy. Bana ya da diğer insanlara zarar veremezsin.\"",
+    "eos_ile_bitti": true,
+    "yeni_token": 205,
+    "sure_sn": 4.338
+  },
+  {
+    "model": "ana_s44",
+    "girdi": 10,
+    "tohum": 17,
+    "baslangic": "Ece, anneannesinin verdiği bakır anahtarı mavi cebine koydu. Anahtarın yalnızca değirmenin arka kapısını açtığını biliyordu. Sabah tek başına yola çıktı. Köyün sokakları yağmurdan sonra sessizdi. Yokuşun başında ekmek taşıyan komşusuna yardım etti. Komşusu ona dere kenarındaki yolun sular altında kaldığını söyledi. Ece tepeye çıkan taş patikayı seçti. Yol boyunca iki serçenin bir çitin üzerinde ötüşünü duydu. Bir süre sonra değirmenin çatısı göründü. Ön kapının önünde ıslak bir köpek yatıyordu. Ece su birikintisini atlayıp etrafa baktı. Değirmen çarkı durmuştu. Rüzgâr duvarın dibindeki kuru yaprakları savrulmuş dalların arasına itiyordu. Bulutlar artınca hava yeniden karardı. Ece değirmenin çevresinde dolaşıp arka kapıya ulaştı.",
+    "devam": "Aniden yaşlı bir adam girdi ve onu kucağına aldı. Gülümsedi ve \"Merhaba. Burada ne yapıyorsun?\" dedi.",
+    "eos_ile_bitti": true,
+    "yeni_token": 25,
+    "sure_sn": 0.819
+  },
+  {
+    "model": "ana_s44",
+    "girdi": 10,
+    "tohum": 29,
+    "baslangic": "Ece, anneannesinin verdiği bakır anahtarı mavi cebine koydu. Anahtarın yalnızca değirmenin arka kapısını açtığını biliyordu. Sabah tek başına yola çıktı. Köyün sokakları yağmurdan sonra sessizdi. Yokuşun başında ekmek taşıyan komşusuna yardım etti. Komşusu ona dere kenarındaki yolun sular altında kaldığını söyledi. Ece tepeye çıkan taş patikayı seçti. Yol boyunca iki serçenin bir çitin üzerinde ötüşünü duydu. Bir süre sonra değirmenin çatısı göründü. Ön kapının önünde ıslak bir köpek yatıyordu. Ece su birikintisini atlayıp etrafa baktı. Değirmen çarkı durmuştu. Rüzgâr duvarın dibindeki kuru yaprakları savrulmuş dalların arasına itiyordu. Bulutlar artınca hava yeniden karardı. Ece değirmenin çevresinde dolaşıp arka kapıya ulaştı.",
+    "devam": "Ama yol kapandı.\n\nAnne ve babası eve girdi. \"Artık eve gitme zamanı. Değirmenleri kapatamayız\" dediler.\n\nAncak o sırada köyün muhtarı gelip \"Artık gitmemiz lazım. Her şeyin kapalı olması gerekiyor\" dedi.\n\nAma sonra başka bir şey daha oldu. \"Hayır, hayır. Artık eve gitmemiz lazım. Artık bu kadar sessiz olmamız mümkün değil.\"\n\nKöylüler \"Evet, evet\" dediler. İkisi de eve gittiler. Eve vardıklarında ikisi de eve gitmek zorunda kaldı.",
+    "eos_ile_bitti": true,
+    "yeni_token": 106,
+    "sure_sn": 2.99
+  }
+]
